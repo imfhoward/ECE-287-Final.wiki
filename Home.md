@@ -8,7 +8,7 @@ The output will be a LCD screen that was built in the board and a VGA monitor
 
 
 Design 
-![]( ECE-287-Final/WeChat Image_20171207224958.jpg )
+See in the code section
 
 Contributions
 Hao Wang: LCD screen display, Keyboard and VGA monitor interface
