@@ -30,7 +30,7 @@ F. Decoder Unit translates the binary to decimal and gives the output to LCD, wh
 Contributions
 1. Hao Wang: 
 
-A. LCD screen display, and Keyboard (Keyboard.vhd file in total)
+A. LCD screen display, and Keyboard (Keyboard.vhd file )
 
     i. Code to get input from the keyboard
     ii.Code to display input/output from the microprocessor on the LCD screen.
