@@ -9,12 +9,19 @@ The whole "equation" of calculation with output will be displayed on a lcd scree
 Design
 
 Please refer to "TopLevelDiagram.jpg" for top level design.
+
 Explanation
+
 A. User enters inputs and operations to keyboard.
+
 B. Keyboard.vhd outputs a unique input code for a key pressed and passes it to logic unit and lcd.
+
 C. LCD displays entered num/operation.
+
 D. Logic unit passes the input code to encoder to convert the input code to a corresponding binary number.
+
 E. When encoder passes the resulting binary number to logic unit, the logic unit performs calculations, resulting in a single unsigned 8 bit number (0 to 255 in decimal), which is then passed to decoder unit (threeditistobinary.vhd file).
+
 F. Decoder Unit translates the binary to decimal and gives the output to LCD, which then displays the output.
 
 * LCD and Keyboard are combined into one file, keyboard.vhd.
