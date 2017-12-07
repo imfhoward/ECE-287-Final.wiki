@@ -3,8 +3,8 @@ Welcome to the ECE-287-Final wiki!
 Introduction
 
 This project is about creating a calculator that can perform basic arithmetic operations(+ - * /).
-Two unsigned 8 bit numbers will be taken as input with an operator from a keyboard interfaced to our design.
-The whole "equation" of calculation with output will be displayed on a lcd screen on fpga board.
+Two unsigned 8 bit numbers are taken as inputs with an operator from a keyboard interfaced to our design.
+The whole "equation" of calculation with output will be displayed on a 16 * 2 lcd screen on fpga board.
 
 Design
 
