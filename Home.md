@@ -1,4 +1,5 @@
 Welcome to the ECE-287-Final wiki!
+
 Introduction
 This project indicates to create a calculator that can process basic calculation (+ - * /) and produce simple graphs.
 There is one input and two outputs
@@ -7,7 +8,7 @@ The output will be a LCD screen that was built in the board and a VGA monitor
 
 
 Design 
- 
+
 
 Contributions
 Hao Wang: LCD screen display, Keyboard and VGA monitor interface
