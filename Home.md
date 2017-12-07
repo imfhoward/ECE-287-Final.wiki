@@ -7,6 +7,7 @@ Two unsigned 8 bit numbers will be taken as input with an operator from a keyboa
 The whole "equation" of calculation with output will be displayed on a lcd screen on fpga board.
 
 Design
+
 Please refer to "TopLevelDiagram.jpg" for top level design.
 Explanation
 A. User enters inputs and operations to keyboard.
